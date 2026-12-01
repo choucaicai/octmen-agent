@@ -406,7 +406,7 @@
 <section class="section hero is-light project-section">
   <div class="container">
     <h2 class="title is-3 has-text-centered">Results</h2>
-    <div class="columns is-variable is-4">
+    <div class="columns is-variable is-4 is-centered">
       <div class="column is-one-third">
         <div class="result-card">
           <h3>Table 1: Total SR on UAV-ON</h3>
@@ -437,36 +437,6 @@
             <text class="chart-label" x="300" y="240" text-anchor="end" transform="rotate(-35 300 240)">OctMem</text>
           </svg>
           <p class="chart-note">OctMem-Agent achieves the highest total SR, improving over OpenFly by 7.5%.</p>
-        </div>
-      </div>
-
-      <div class="column is-one-third">
-        <div class="result-card">
-          <h3>Table 2: Seen and Unseen SR</h3>
-          <svg class="chart" viewBox="0 0 360 260" role="img" aria-label="Seen and unseen success rate comparison">
-            <line class="chart-axis" x1="44" y1="220" x2="335" y2="220"></line>
-            <line class="chart-axis" x1="44" y1="45" x2="44" y2="220"></line>
-            <text class="chart-title" x="44" y="28">Success Rate (%)</text>
-            <rect x="66" y="188.2" width="18" height="31.8" fill="#38bdf8"></rect>
-            <rect x="86" y="195.4" width="18" height="24.6" fill="#f59e0b"></rect>
-            <text class="chart-label" x="56" y="238">AerialVLN</text>
-            <rect x="136" y="120.8" width="18" height="99.2" fill="#38bdf8"></rect>
-            <rect x="156" y="145.1" width="18" height="74.9" fill="#f59e0b"></rect>
-            <text class="chart-label" x="133" y="238">Navid</text>
-            <rect x="206" y="134.0" width="18" height="86.0" fill="#38bdf8"></rect>
-            <rect x="226" y="137.3" width="18" height="82.7" fill="#f59e0b"></rect>
-            <text class="chart-label" x="198" y="238">OpenFly</text>
-            <rect x="276" y="60.9" width="18" height="159.1" fill="#2563eb"></rect>
-            <rect x="296" y="97.0" width="18" height="123.0" fill="#f97316"></rect>
-            <text class="chart-label" x="270" y="238">OctMem</text>
-            <rect x="58" y="43" width="10" height="10" fill="#38bdf8"></rect>
-            <text class="chart-label" x="72" y="52">Seen</text>
-            <rect x="118" y="43" width="10" height="10" fill="#f59e0b"></rect>
-            <text class="chart-label" x="132" y="52">Unseen</text>
-            <text class="chart-value" x="271" y="56">22.72</text>
-            <text class="chart-value" x="291" y="92">17.57</text>
-          </svg>
-          <p class="chart-note">The model keeps the best SR in both seen and unseen environments.</p>
         </div>
       </div>
 
